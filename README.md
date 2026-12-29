@@ -14,6 +14,7 @@ This repository contains my attempts at the daily Advent of Code puzzles. Each d
 ├── day2/
 ├── day3/
 ├── ...
+├── .gitignore
 └── README.md
 ```
 
