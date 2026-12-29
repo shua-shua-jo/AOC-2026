@@ -31,7 +31,7 @@ The exact structure and programming language may evolve as the challenge progres
 | --- | ------ | ------ |
 | 01 | ✅ | ✅ |
 | 02 | ✅ | ✅ |
-| 03 | — | — |
+| 03 | ✅ | ✅ |
 | 04 | — | — |
 | 05 | — | — |
 | 06 | — | — |
